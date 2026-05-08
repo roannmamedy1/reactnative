@@ -1,0 +1,12 @@
+{
+  "name": "SetUP",
+  "displayName": "SetUp",
+  "slug": "setup",
+  "version": "1.0.0",
+  "expo": {
+    "assetBundlePatterns": ["**/*"],
+    "extra": {
+      "storybookEnabled": "false"
+    }
+  }
+}
